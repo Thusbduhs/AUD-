@@ -1,0 +1,8 @@
+{
+  "name": "Remix SyncVoice Pro Realtime Chat",
+  "description": "Premium audio chatroom app featuring instant profile updates, social feeds, and seamless real-time synchronization for high-quality communication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
